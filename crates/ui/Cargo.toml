@@ -1,0 +1,12 @@
+[package]
+name = "masuzu-ui"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+serde.workspace = true
+toml.workspace = true
+fluent-bundle = "0.15"
+unic-langid = "0.9"
+masuzu-core = { path = "../core" }

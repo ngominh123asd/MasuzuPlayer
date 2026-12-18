@@ -1,0 +1,16 @@
+[package]
+name = "masuzu-player"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+build = "build.rs"
+
+[dependencies]
+anyhow.workspace = true
+raw-window-handle.workspace = true
+rfd = { version = "0.15", default-features = false }
+winit.workspace = true
+masuzu-core = { path = "../core" }
+masuzu-render = { path = "../render" }
+masuzu-ui = { path = "../ui" }
+masuzu-platform-windows = { path = "../platform_windows" }

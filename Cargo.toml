@@ -1,0 +1,30 @@
+[workspace]
+members = ["crates/core", "crates/render", "crates/ui", "crates/platform_windows", "crates/app"]
+resolver = "2"
+
+[workspace.package]
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.85"
+
+[workspace.dependencies]
+anyhow = "1"
+bytemuck = { version = "1", features = ["derive"] }
+raw-window-handle = "0.6"
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+winit = "0.30"
+windows = "0.58"
+
+[workspace.metadata.masuzu-player]
+product-name = "Masuzu Player"
+identifier = "com.masuzu.player"
+target = "Windows 11 x64"
+engine = "LGPL libmpv loaded dynamically"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true

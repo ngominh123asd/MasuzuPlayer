@@ -1,0 +1,7 @@
+/target/
+/.runtime/
+/dist/
+/docs/reference/macos27/*.png
+/docs/reference/macos27/*.mp4
+/Dac_ta_Media_Player_macOS27_Windows_Rust_v1.0.md
+/docs/CHECKLIST.md

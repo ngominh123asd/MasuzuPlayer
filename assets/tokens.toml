@@ -1,0 +1,40 @@
+# Layout and material tokens. Dimensions are in dp.
+# hud_tint uses sRGB RGBA for macOS dark vibrancy glass blending; other colors use linear RGBA.
+window_radius = 10.0
+title_bar_height = 28.0
+hud_height = 76.0
+hud_radius = 18.0
+hud_side_margin = 16.0
+hud_bottom_margin = 24.0
+hud_width_min = 340.0
+hud_width_max = 480.0
+hud_width_ratio = 0.78
+hud_tint = [0.11, 0.11, 0.125, 0.74]
+timeline_track = [0.55, 0.55, 0.58, 0.24]
+volume_track = [0.55, 0.55, 0.58, 0.24]
+tl_diameter = 12.0
+tl_spacing = 20.0
+tl_left = 12.0
+volume_slider_width = 84.0
+volume_thumb_size = 12.2
+scrubber_height = 4.0
+scrubber_hover_height = 5.0
+scrubber_thumb_size = 12.2
+scrubber_thumb_hover_size = 13.6
+hud_hide_delay = 3.0
+hud_enter = 0.15
+hud_exit = 0.4
+reduced_motion = 0.1
+icon_primary = 20.0
+icon_secondary = 16.0
+time_font_size = 11.0
+glass_edge_alpha = 0.16
+[glass]
+tint = [0.06, 0.55]
+diffusion = [0.25, 0.85]
+blur = [10.0, 28.0]
+refraction = [10.0, 3.0]
+edge = [14.0, 8.0]
+specular = [1.0, 0.6]
+saturation = [1.5, 1.15]
+chroma = [0.45, 0.25]

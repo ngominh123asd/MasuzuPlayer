@@ -1,0 +1,17 @@
+app-name = Masuzu Player
+empty-drop = Drop a file here or press Ctrl+O
+open-file = Open File…
+open-location = Open Location…
+play = Play
+pause = Pause
+skip-back = Skip Back
+skip-forward = Skip Forward
+settings = Settings…
+playlist = Chapters and Playlist
+error-title = Unable to play this file
+error-open = Open Another File
+close = Close
+live = LIVE
+show-details = Show Details
+loop-playback = Loop
+replay-start = Replay from Start

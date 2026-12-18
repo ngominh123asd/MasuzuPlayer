@@ -1,0 +1,17 @@
+app-name = Masuzu Player
+empty-drop = Kéo thả tệp vào đây hoặc nhấn Ctrl+O
+open-file = Mở tệp…
+open-location = Mở địa chỉ…
+play = Phát
+pause = Tạm dừng
+skip-back = Tua lùi
+skip-forward = Tua tới
+settings = Cài đặt…
+playlist = Chương và danh sách phát
+error-title = Không thể phát tệp này
+error-open = Mở tệp khác
+close = Đóng
+live = TRỰC TIẾP
+show-details = Hiện chi tiết
+loop-playback = Lặp lại
+replay-start = Phát lại từ đầu
